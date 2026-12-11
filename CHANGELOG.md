@@ -4,6 +4,12 @@ All notable changes to `laratickets` will be documented in this file.
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-11
+
+### Changed
+
+- **Laravel 12 is no longer supported: the package now requires `illuminate/contracts` `^13.46` and `orchestra/testbench` `^11.0`, and the Laravel 12 jobs are removed from the CI matrix (the MySQL integration job now runs on Laravel 13).** Reason: advisory PKSA-t3j2-z489-s8s7 (GHSA-4829-mfp9-g3rr, operator injection in `whereRelation()`, `wherePivot()` and `whereNot()`) affects every `laravel/framework` release below 13.46.0 and has no fix on the 12.x line, so Composer 2.11 no longer resolves any Laravel 12 release. Applications still on Laravel 12 keep resolving the last release with Laravel 12 support (1.3.0), which stays published unchanged. (AID-2550)
+
 ## [1.3.0] - 2026-11-26
 
 ### Fixed
