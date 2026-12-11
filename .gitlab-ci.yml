@@ -108,14 +108,13 @@ phpstan:
 
 # --- Stage: test --------------------------------------------------------------
 
+# Laravel 12 retirado (AID-2550): PKSA-t3j2-z489-s8s7 no tiene corrección en
+# 12.x y Composer 2.11 ya no resuelve ninguna 12.x.
 pest:
   stage: test
   image: aichadigital/laravel-ci:$PHP_VERSION
   parallel:
     matrix:
-      - PHP_VERSION: ["8.3", "8.4"]
-        LARAVEL: "12.*"
-        TESTBENCH: "10.*"
       - PHP_VERSION: ["8.3", "8.4"]
         LARAVEL: "13.*"
         TESTBENCH: "11.*"
@@ -182,7 +181,7 @@ mysql-integration:
       alias: mysql
   variables:
     PHP_VERSION: "8.3"
-    LARAVEL: "12.*"
+    LARAVEL: "13.*"
     MYSQL_ROOT_PASSWORD: root
     MYSQL_DATABASE: laratickets_test
     LARATICKETS_TEST_MYSQL_HOST: mysql
@@ -192,7 +191,7 @@ mysql-integration:
     LARATICKETS_TEST_MYSQL_PASSWORD: root
   before_script:
     - php -v | head -1
-    - composer require "laravel/framework:12.*" "orchestra/testbench:10.*" --no-interaction --no-update
+    - composer require "laravel/framework:13.*" "orchestra/testbench:11.*" --no-interaction --no-update
     - composer update --prefer-stable --prefer-dist --no-interaction --no-progress
   script:
     # Espera con PDO (la imagen trae pdo_mysql). No se usa mysqladmin: la imagen

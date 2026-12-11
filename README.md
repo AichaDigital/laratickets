@@ -6,7 +6,7 @@
 [![Coverage](https://gitlab.castris.com/aichadigital/laratickets/badges/main/coverage.svg?style=flat-square)](https://gitlab.castris.com/aichadigital/laratickets/-/pipelines)
 [![PHPStan level 6](https://img.shields.io/badge/PHPStan-level%206-green.svg?style=flat-square&logo=php)](https://phpstan.org/)
 [![PHP Version](https://img.shields.io/packagist/php-v/aichadigital/laratickets.svg?style=flat-square&logo=php)](https://packagist.org/packages/aichadigital/laratickets)
-[![Laravel Version](https://img.shields.io/badge/Laravel-12.x%20%7C%2013.x-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
+[![Laravel Version](https://img.shields.io/badge/Laravel-13.46%2B-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
 [![License](https://img.shields.io/packagist/l/aichadigital/laratickets.svg?style=flat-square)](https://packagist.org/packages/aichadigital/laratickets)
 <!-- AI-BADGES:END -->
 
@@ -52,7 +52,7 @@ A comprehensive, UUID-first support ticket management system for Laravel with 4-
 ## Requirements
 
 - PHP 8.4+
-- Laravel 12.x
+- Laravel 13.46 or later (Laravel 12 dropped, see CHANGELOG)
 
 ## Installation
 
